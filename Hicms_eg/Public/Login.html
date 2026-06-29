@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+    <title>تسجيل الدخول</title>
+</head>
+<body>
+    <div class="container">
+            <div class="loader" id="loader"></div>
+
+        <div class="piner">
+            <h1>المعهد العالى للحاسبات و نظم المعلومات و علوم الادارة بشبرا الخيمة</h1>
+
+            <form action="" id="loginForm">
+                <h3>سجل الي لوحة التحكم الخاصة بك</h3>
+                <h4>ملاحظه: لابد من ادخال جميع الارقام باللغة الإنجليزية (الهاتف , كودالطالب)</h4>
+                <h5>تسجيل الدخول كطالب ( يلزم انشاء حساب برقم تسجيلك بالمعهد )</h5>
+
+                <input type="text" placeholder="كود الطالب" required id="studentCode">
+                <input type="password" placeholder="كلمة المرور" required id="password">
+                <button type="button" onclick="login()">تسجيل الدخول</button>
+                <div class="box">
+                    <img src="img/expression.png" alt="">
+                    <h3>لدي شكوي</h3>
+                </div>
+            </form>
+        </div>
+        
+
+        <img src="img/background.jpg" alt="" class="background-image">
+    </div>
+</body>
+</html>

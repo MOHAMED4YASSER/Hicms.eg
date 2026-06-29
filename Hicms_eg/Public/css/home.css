@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 1920px;
+    height: 1080px;
+    overflow:  hidden;
+}
+
+
+header{
+    width: 100vw;
+    height: 70px;
+    overflow: hidden;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+
+header .img1{
+    width: 80px;
+    float: left;
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+header .img2{
+    width: 40px;
+    float: right;
+    margin-right: 10px;
+    margin-top: 16px;
+}
+
+.section1{
+    width: 1920px;
+    height: 50px;
+    overflow: hidden;
+}
+
+.section1 h3{
+    margin-top: 20px;
+    display: inline-block;
+    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+
+
+.section1 .h3-rtl{
+    float: left;
+    margin-left: 150px;
+}
+
+.section1 .h3-ltr{
+    float: right;
+    margin-right: 150px;
+}
+
+
+.section1 .h3-ltr font{
+    color: dodgerblue;
+    font-weight: 600;
+}
+
+h2{
+    width: 78%;
+    height: 40px;
+    margin-top: 30px;
+    text-align: center;
+    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    background: #326896;
+    padding-top: 14px;
+    color: white;
+    margin-left: 10%;
+}
+
+table{
+    width: 72%;
+    height: auto;
+    margin-top: 10px;
+    margin-left: 13%;
+    border-collapse: collapse;
+    direction: rtl;
+}
+
+
+table tr{
+    width:78%;
+    height: 40px;
+    padding: 0px;
+    background: #507DD2;
+    overflow: hidden;
+    direction: rtl;
+}
+table tr th{
+    width:0px;
+    height: 40px;
+    font-size: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    direction: rtl;
+    border-right: 1px solid white;
+    border-left: 1px solid white;
+    color: white;
+}
+
+
+table tr td{
+    text-align: center;
+    width:0px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    direction: rtl;
+    border-right: 1px solid white;
+    border-left: 1px solid white;
+    color: black;
+    background: #BFDFF9;
+    
+}
+
+
+.table2{
+    width: 72%;
+    height: auto;
+    margin-top: 10px;
+    margin-left: 13%;
+    border-collapse: collapse;
+    direction: rtl;
+}
+
+
+.table2 .th1{
+    width:17%;
+    height: auto;
+    overflow: hidden;
+}
+
+.table2 .th2{
+    width:17%;
+    height: auto;
+    overflow: hidden;
+}
+
+.table2 .th3{
+    width:45%;
+    height: auto;
+    overflow: hidden;
+}
+
+
+
+.table2 .tr1 td{
+    background: #EFF3FC;
+}
+
